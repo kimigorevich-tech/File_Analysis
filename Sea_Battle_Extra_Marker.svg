@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="28.484619"
+   height="28.418457"
+   viewBox="0 0 28.484619 28.418457"
+   version="1.1"
+   id="svg344"
+   sodipodi:docname="Символ Морского Сражения.svg"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <sodipodi:namedview
+     id="namedview344"
+     pagecolor="#505050"
+     bordercolor="#ffffff"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="1"
+     inkscape:deskcolor="#505050"
+     inkscape:zoom="1.9868216"
+     inkscape:cx="1364.7426"
+     inkscape:cy="588.12528"
+     inkscape:current-layer="g345"
+     showgrid="false">
+    <inkscape:page
+       x="0"
+       y="0"
+       width="28.484619"
+       height="28.418457"
+       id="page2"
+       margin="0"
+       bleed="0" />
+  </sodipodi:namedview>
+  <title
+     id="title1">Слайд LOCAL — историческая инфографика</title>
+  <desc
+     id="desc1">Отображён текущий баннер и накопленные маркеры. Фоновые флаги назначаются только текущим и ранее выбранным странам focus_country; остальные страны нейтральны, кроме локальных компонентов с маркерами сражений. Сохранено исключение Французской Гвианы и подписи морских сражений. Проекция BIP-REF19-39.207964: Референсно-калиброванная цилиндрическая проекция REF19.</desc>
+  <defs
+     id="defs1">
+    <clipPath
+       id="mapClip">
+      <rect
+         x="738"
+         y="54"
+         width="1134"
+         height="972"
+         id="rect1" />
+    </clipPath>
+  </defs>
+  <g
+     clip-path="url(#mapClip)"
+     id="g344"
+     transform="translate(-1082.6241,-534.81561)">
+    <defs
+       id="defs31" />
+    <defs
+       id="defs34" />
+    <defs
+       id="defs37" />
+    <defs
+       id="defs40" />
+    <defs
+       id="defs43" />
+    <defs
+       id="defs46" />
+    <defs
+       id="defs49" />
+    <defs
+       id="defs52" />
+    <defs
+       id="defs55" />
+    <defs
+       id="defs58" />
+    <defs
+       id="defs135" />
+    <defs
+       id="defs138" />
+    <defs
+       id="defs141" />
+    <defs
+       id="defs144" />
+    <defs
+       id="defs147" />
+    <defs
+       id="defs150" />
+    <defs
+       id="defs153" />
+    <defs
+       id="defs156" />
+    <defs
+       id="defs159" />
+    <defs
+       id="defs162" />
+    <defs
+       id="defs165" />
+    <defs
+       id="defs168" />
+    <defs
+       id="defs171" />
+    <defs
+       id="defs174" />
+    <defs
+       id="defs177" />
+    <defs
+       id="defs180" />
+    <defs
+       id="defs183" />
+    <defs
+       id="defs186" />
+    <defs
+       id="defs189" />
+    <defs
+       id="defs192" />
+    <defs
+       id="defs195" />
+    <defs
+       id="defs198" />
+    <defs
+       id="defs201" />
+    <defs
+       id="defs204" />
+    <defs
+       id="defs207" />
+    <defs
+       id="defs210" />
+    <defs
+       id="defs213" />
+    <defs
+       id="defs216" />
+    <defs
+       id="defs219" />
+    <g
+       id="g345"
+       style="display:inline"
+       transform="matrix(4.3830565,0,0,4.3830565,-3710.3382,-1805.9981)"
+       inkscape:label="Battle_Explosion">
+      <path
+         d="m 1096.7699,534.39258 0.5289,1.46077 1.486,-0.5289 -0.5289,1.43558 1.4356,0.5289 -1.4356,0.5289 0.5289,1.46077 -1.486,-0.5289 -0.5289,1.46077 -0.5289,-1.46077 -1.4859,0.5289 0.5289,-1.46077 -1.4356,-0.5289 1.4356,-0.5289 -0.5289,-1.43558 1.4859,0.5289 z"
+         fill="#f5e9cc"
+         stroke="#c79a4a"
+         stroke-width="0.226671"
+         id="path35"
+         style="display:inline;fill:#b20000;fill-opacity:1"
+         inkscape:label="Battle_Explosion_Sea" />
+    </g>
+  </g>
+  <metadata
+     id="metadata346">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:title>Слайд LOCAL — историческая инфографика</dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+</svg>
