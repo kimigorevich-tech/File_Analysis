@@ -1,0 +1,2 @@
+﻿battle_id (map_id);slide_number;date_display;battle_name;map_label;focus_country;СТРАНА СРАЖЕНИЯ;Место Сражения;latitude;longitude;winner_name;winner_flags;loser_name;loser_flags;map_window;map_flags;location_type
+srazhenie_pri_fishgarde_158;159;22 – 24 февраля 1797;Сражение при Фишгарде;Фишгард;United Kingdom;ВЕЛИКОБРИТАНИЯ;Фишгард, Уэльс;51.9982;-4.9804;Великобритания;GB;Первая Французская республика;FR;WINDOW-1;"GB;FR";COASTAL_UNCERTAIN
