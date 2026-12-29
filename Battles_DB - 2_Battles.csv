@@ -1,0 +1,5 @@
+﻿battle_id (map_id);slide_number;date_display;battle_name;map_label;focus_country;СТРАНА СРАЖЕНИЯ;Место Сражения;latitude;longitude;winner_name;winner_flags;loser_name;loser_flags;map_window;map_flags;location_type
+srazhenie_pri_ondskhote_041;42;6 – 8 сентября 1793;Сражение при Ондсхоте;Ондсхот;France;ФРАНЦИЯ;Ондсхот;50.9803;2.5861;Первая Французская республика;FR;"Великобритания
+Курфюрство Ганновер
+Гессен-Кассель";"GB;DE";WINDOW-1;"FR;GB;DE";LAND
+srazhenie_pri_voltri_115;116;10 апреля 1796;Сражение при Вольтри;Вольтри;Italy;ИТАЛИЯ;Вольтри, Генуя;44.4278;8.7528;Габсбургская монархия;AT;Первая Французская республика;FR;WINDOW-1;"AT;FR";LAND
